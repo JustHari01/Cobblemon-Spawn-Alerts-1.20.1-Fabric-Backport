@@ -9,6 +9,10 @@ architectury {
 
 loom {
     silentMojangMappingsLicense()
+    mixin {
+        defaultRefmapName.set("common-common-refmap.json")
+        useLegacyMixinAp.set(true)
+    }
 }
 
 repositories {
