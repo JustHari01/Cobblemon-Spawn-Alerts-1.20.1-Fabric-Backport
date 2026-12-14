@@ -1,5 +1,9 @@
 # Changelog from February 21, 2026 onwards. See Modrinth for previous versions.
 
+## Fabric 1.20.1 backport — 1.13.2+1.20.1.unofficial.2
+- Fixed the spawn-command mixin target for the Minecraft 1.20.1 Fabric branch.
+- AI assistance was used in preparing this compatibility update and release.
+
 ## [1.12.0]
 ### 🚨 BREAKING CHANGES 🚨
 Replaced the Adventure library with Ember's Text API - Thanks to @TysonTheEmber!
